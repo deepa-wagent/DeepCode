@@ -4,6 +4,12 @@ DeepCode 的主要变化，最新的在前，每天一条。正式版本号写�
 PyPI 上的包名是 [deepcode-hku](https://pypi.org/project/deepcode-hku/)。
 English: [CHANGELOG.md](CHANGELOG.md).
 
+## 2027-01-03 · 新增 AI API (aiapi.network) 服务商模板
+
+- **多一个网关模板。** 在设置中选择 AI API (aiapi.network)，或运行
+  `deepcode provider set my-aiapi --template aiapi-network --api-key`。密钥在
+  [aiapi.network/keys](https://aiapi.network/keys) 创建。
+
 ## 2027-01-02 · DeepCode v2.5.1：安全修复、新界面、插件和看图片
 
 - **请尽快更新。** v2.5.1 修好了多个安全问题，其中有几个比较严重，旧版本不会再单独修。用 uv 安装的

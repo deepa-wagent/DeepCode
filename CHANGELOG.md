@@ -5,6 +5,12 @@ Released versions are named in the entry title; the version on PyPI is
 [deepcode-hku](https://pypi.org/project/deepcode-hku/). 中文版见
 [CHANGELOG_ZH.md](CHANGELOG_ZH.md).
 
+## 2027-01-03 · AI API (aiapi.network) as a provider template
+
+- **One more gateway template.** Choose AI API (aiapi.network) in Settings, or
+  run `deepcode provider set my-aiapi --template aiapi-network --api-key`. Keys
+  come from [aiapi.network/keys](https://aiapi.network/keys).
+
 ## 2027-01-02 · DeepCode v2.5.1: security fixes, a new look, plugins and pictures
 
 - **Please update.** v2.5.1 fixes several security problems, some of them serious.
